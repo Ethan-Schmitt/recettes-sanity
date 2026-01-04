@@ -5,6 +5,7 @@ export default defineCliConfig({
     projectId: 'pv51b7bd',
     dataset: 'production'
   },
+  studioHost: process.env.SANITY_STUDIO_HOST, 
   deployment: {
     /**
      * Enable auto-updates for studios.
